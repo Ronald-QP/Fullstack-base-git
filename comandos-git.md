@@ -11,3 +11,7 @@ git init
 git add .
 git commit -m "ejemplo  html"
 ""
+## Github
+""
+git remote add origin https://github.com/ccchura94/fullstack-bases-git.git
+""
